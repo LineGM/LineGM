@@ -1,18 +1,18 @@
-<h1> Hi, welcome! <img src="https://i.pinimg.com/originals/e0/db/86/e0db8690895407d039b94f75b6244035.gif" width="40"/> </h1>
+<h1> Hi there! <img src="https://i.pinimg.com/originals/e0/db/86/e0db8690895407d039b94f75b6244035.gif" width="40"/> </h1>
 
-I'm Gleb Gudkov, a first-year student at the master's program of the Kazan Aviation Institute (<a href="https://kai.ru/web/en">KNRTU-KAI</a>)✈️
+I'm Gleb Gudkov, a first-year master's student at the Kazan Aviation Institute (<a href="https://kai.ru/web/en">KNRTU-KAI</a>). ✈️
 
-My major: Informatics and computer engineering. Artificial intelligence and CAD. 
+My field of study is Informatics and Computer Engineering, with a focus on artificial intelligence and computer-aided design (CAD).
 
-Also, I am an alumni of the Kazan branch of School 21 (intra platform), when it was still part of <a href="https://www.42network.org/">Association 42</a>. My nickname was Lhanna.
+I studied at School 21’s Kazan campus when it was still part of the <a href="https://www.42network.org/">42 Network</a>. I’m an alumnus of the school, and my Intra username was `Lhanna`.
 
 <div id="badges" align="center">
   <a href="https://t.me/LineGM">
-  <img src="https://img.shields.io/badge/telegram-LineGM-black?style=for-the-badge&logo=tg&logoColor=white">
+  <img src="https://img.shields.io/badge/telegram-LineGM-black?style=for-the-badge&logo=telegram&logoColor=white">
   </a>
 </div>
 
-## View my badges
+## Certifications & Badges
 <!--START_SECTION:badges-->
 <p align="center">
   <a href="https://www.credly.com/badges/fa42f413-d799-44b6-ad58-bb2dedf70f40" title="Building GenAI Applications with MongoDB"><img src="https://images.credly.com/size/110x110/images/5bca6dc6-1e23-4f72-9368-dbc0cbf8b5cc/blob" width="128" height="128" alt="Building GenAI Applications with MongoDB"></a>
@@ -39,7 +39,7 @@ Also, I am an alumni of the Kazan branch of School 21 (intra platform), when it 
 </p>
 <!--END_SECTION:badges-->
 
-<h2> Stats </h2>
+<h2> GitHub Stats </h2>
 
-|[![LineGM Github stats](https://github-readme-stats.vercel.app/api?username=LineGM&count_private=true&show_icons=true&hide_border=true&theme=cobalt&hide_rank=true)](https://github.com/LineGM?tab=repositories) | ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LineGM&layout=compact&hide_border=true&theme=cobalt) |
+|[![LineGM GitHub stats](https://github-readme-stats.vercel.app/api?username=LineGM&count_private=true&show_icons=true&hide_border=true&theme=cobalt&hide_rank=true)](https://github.com/LineGM?tab=repositories) | ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LineGM&layout=compact&hide_border=true&theme=cobalt) |
 |---|---|
